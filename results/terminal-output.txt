@@ -1,0 +1,22 @@
+HPC DATA LOCALITY OPTIMIZATION
+Python 3.12.16 | NumPy 2.3.5 | x86_64
+
+Matrix: 1024 x 1024
+Baseline strides: (8192, 8); optimized: (8, 8192)
+Baseline: 0.008757 s | Optimized: 0.001692 s
+Speedup: 5.17x | Reduction: 80.67%
+Correctness: PASSED
+
+Matrix: 2048 x 2048
+Baseline strides: (16384, 8); optimized: (8, 16384)
+Baseline: 0.034120 s | Optimized: 0.004413 s
+Speedup: 7.73x | Reduction: 87.07%
+Correctness: PASSED
+
+Matrix: 4096 x 4096
+Baseline strides: (32768, 8); optimized: (8, 32768)
+Baseline: 0.299106 s | Optimized: 0.011306 s
+Speedup: 26.46x | Reduction: 96.22%
+Correctness: PASSED
+
+Saved benchmark.csv and performance.png in results/
